@@ -103,3 +103,4 @@ To get the project up and running on your local machine, follow these steps.
 -   `src/lib/`: Utility functions and libraries.
 -   `docs/`: Backend configuration and schema definitions (`backend.json`).
 -   `public/`: Static assets like images and logos.
+# Curcorwith-mlmodel
